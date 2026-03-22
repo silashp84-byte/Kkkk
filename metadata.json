@@ -1,0 +1,5 @@
+{
+  "name": "PIX Payment & Info Portal",
+  "description": "A secure portal to initiate PIX payments and search for information using Google Search grounding.",
+  "requestFramePermissions": []
+}
